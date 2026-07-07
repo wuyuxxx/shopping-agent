@@ -1,0 +1,20 @@
+# Large model files — download separately
+docker/embedding/bge-large-zh-v1.5/pytorch_model.bin
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# IDE
+.idea/
+
+# Environment
+.env
+
+# Data
+logs/
